@@ -6,9 +6,19 @@ st.set_page_config(
     layout="wide"
 )
 
-df = pd.read_csv(
-    r"C:\\Users\\hindu\\Desktop\\pca\\data\\processed\\transformed_data.csv"
+from pathlib import Path
+import pandas as pd
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+csv_path = (
+    BASE_DIR
+    / "data"
+    / "processed"
+    / "transformed_data.csv"
 )
+
+df = pd.read_csv(csv_path)
 
 st.title(
     "Student Performance PCA Dashboard"

@@ -62,31 +62,15 @@ with tab2:
 
     from pathlib import Path
 
-    BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 
-    heatmap_path = (
-    BASE_DIR
-    / "outputs"
-    / "correlation_heatmap.png"
-)
+heatmap_path = BASE_DIR / "src" / "correlation_heatmap.png"
+scatter_path = BASE_DIR / "src" / "pca_scatter.png"
+scree_path = BASE_DIR / "src" / "scree_plot.png"
 
-    st.image(str(heatmap_path))
-
-    scree_path = (
-    BASE_DIR
-    / "outputs"
-    / "scree_plot.png"
-)
-
-    st.image(str(scree_path))
-
-    pca_path = (
-    BASE_DIR
-    / "outputs"
-    / "pca_scatter.png"
-)
-
-    st.image(str(pca_path))
+st.image(str(heatmap_path))
+st.image(str(scatter_path))
+st.image(str(scree_path))
 
 with tab3:
 

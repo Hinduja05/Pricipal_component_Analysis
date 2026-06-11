@@ -60,17 +60,33 @@ with tab1:
 
 with tab2:
 
-    st.image(
-        "../src/correlation_heatmap.png"
-    )
+    from pathlib import Path
 
-    st.image(
-        "../src/scree_plot.png"
-    )
+    BASE_DIR = Path(__file__).resolve().parent.parent
 
-    st.image(
-        "../src/pca_scatter.png"
-    )
+    heatmap_path = (
+    BASE_DIR
+    / "outputs"
+    / "correlation_heatmap.png"
+)
+
+    st.image(str(heatmap_path))
+
+    scree_path = (
+    BASE_DIR
+    / "outputs"
+    / "scree_plot.png"
+)
+
+    st.image(str(scree_path))
+
+    pca_path = (
+    BASE_DIR
+    / "outputs"
+    / "pca_scatter.png"
+)
+
+    st.image(str(pca_path))
 
 with tab3:
 
